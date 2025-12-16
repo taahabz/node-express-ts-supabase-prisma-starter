@@ -67,7 +67,7 @@ Now fill in each variable:
 
 #### **DATABASE_URL & DIRECT_URL**
 
-**Step 1: Create dedicated Prisma user** (recommended for better monitoring):
+**Step 1: Create dedicated Prisma user**:
 
 Go to **SQL Editor** in Supabase and run:
 
